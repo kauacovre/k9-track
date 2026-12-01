@@ -1,6 +1,12 @@
-# Como rodar projeto
-Pré-requisito ter **Node.js** instalado
+## Como rodar o projeto
 
-### Dentro da pasta do projeto rode
-npm Install;
+Pré-requisito: **Node.js** (LTS) instalado.
+
+No **CMD** (Prompt de Comando do Windows), dentro da pasta do projeto:
+
+```cmd
+npm install
 npm run dev
+```
+
+Depois, abra o endereço exibido no terminal (por padrão `http://localhost:5173`).
