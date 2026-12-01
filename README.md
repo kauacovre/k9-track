@@ -2,5 +2,5 @@
 Pré-requisito ter **Node.js** instalado
 
 Dentro da pasta do projeto rode:
-npm Install
+npm Install;
 npm run dev
